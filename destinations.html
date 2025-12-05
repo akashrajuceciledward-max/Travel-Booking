@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Destinations | TravelHub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">✈️ TravelHub</h1>
+
+      <ul class="hidden md:flex gap-6 text-lg">
+        <li><a href="index.html" class="hover:text-blue-600">Home</a></li>
+        <li class="text-blue-600 font-semibold">Destinations</li>
+        <li><a href="booking.html" class="hover:text-blue-600">Booking</a></li>
+        <li><a href="contact.html" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Menu -->
+      <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+    </div>
+
+    <div id="mobileNav" class="hidden flex flex-col gap-2 px-6 pb-3 md:hidden">
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+
+  <!-- FILTER BAR -->
+  <section class="max-w-6xl mx-auto px-4 mt-6">
+    <h2 class="text-3xl font-bold mb-4">Find Your Destination</h2>
+
+    <div class="flex flex-wrap gap-4">
+      <input
+        id="searchCountry"
+        placeholder="Search by country..."
+        class="px-4 py-2 border rounded w-60"
+      />
+
+      <input
+        id="maxPrice"
+        type="number"
+        placeholder="Max Price"
+        class="px-4 py-2 border rounded w-40"
+      />
+
+      <button
+        id="filterBtn"
+        class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700"
+      >
+        Apply Filter
+      </button>
+    </div>
+  </section>
+
+
+  <!-- DESTINATION GRID -->
+  <section class="max-w-6xl mx-auto px-4 mt-8">
+    <div
+      id="destGrid"
+      class="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"
+    >
+      <!-- JS will inject cards here -->
+    </div>
+  </section>
+
+
+  <footer class="bg-gray-900 text-center text-white py-5 mt-10">
+    <p>© 2025 TravelHub</p>
+  </footer>
+
+  <!-- IMPORTANT -->
+<script type="module" src="js/destinations.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact Us | TravelHub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">✈️ TravelHub</h1>
+
+      <ul class="hidden md:flex gap-6 text-lg">
+        <li><a href="index.html" class="hover:text-blue-600">Home</a></li>
+        <li><a href="destinations.html" class="hover:text-blue-600">Destinations</a></li>
+        <li><a href="booking.html" class="hover:text-blue-600">Booking</a></li>
+        <li class="text-blue-600 font-semibold">Contact</li>
+      </ul>
+
+      <!-- Mobile Menu -->
+      <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+    </div>
+
+    <div id="mobileNav" class="hidden flex flex-col gap-2 px-6 pb-3 md:hidden">
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- CONTACT SECTION -->
+  <section class="max-w-6xl mx-auto px-4 mt-10 mb-10">
+    <h2 class="text-4xl font-bold text-center mb-2">Contact Us</h2>
+    <p class="text-center text-gray-600 mb-10">We'd love to hear from you! Reach out with any questions or feedback.</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+      <!-- CONTACT FORM -->
+      <div class="bg-white shadow-lg rounded-xl p-6">
+        <h3 class="text-2xl font-bold mb-6">Send us a Message</h3>
+
+        <form id="contactForm" class="space-y-4">
+          <div>
+            <label class="block text-sm font-semibold mb-2">Full Name</label>
+            <input 
+              id="contactName" 
+              type="text" 
+              placeholder="Your Name" 
+              class="w-full border border-gray-300 px-4 py-2 rounded focus:outline-none focus:ring-2 focus:ring-blue-600"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-2">Email</label>
+            <input 
+              id="contactEmail" 
+              type="email" 
+              placeholder="your@email.com" 
+              class="w-full border border-gray-300 px-4 py-2 rounded focus:outline-none focus:ring-2 focus:ring-blue-600"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-2">Phone</label>
+            <input 
+              id="contactPhone" 
+              type="tel" 
+              placeholder="Your Phone Number" 
+              class="w-full border border-gray-300 px-4 py-2 rounded focus:outline-none focus:ring-2 focus:ring-blue-600"
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-2">Subject</label>
+            <input 
+              id="contactSubject" 
+              type="text" 
+              placeholder="Message Subject" 
+              class="w-full border border-gray-300 px-4 py-2 rounded focus:outline-none focus:ring-2 focus:ring-blue-600"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-2">Message</label>
+            <textarea 
+              id="contactMessage" 
+              placeholder="Your Message" 
+              rows="5"
+              class="w-full border border-gray-300 px-4 py-2 rounded focus:outline-none focus:ring-2 focus:ring-blue-600"
+              required
+            ></textarea>
+          </div>
+
+          <button 
+            type="submit" 
+            class="w-full bg-blue-600 text-white px-6 py-3 rounded text-lg hover:bg-blue-700 transition"
+          >
+            Send Message
+          </button>
+
+          <p id="contactSuccess" class="text-green-600 text-center text-sm hidden">Thank you! Your message has been sent successfully.</p>
+          <p id="contactError" class="text-red-600 text-center text-sm hidden">Please fill in all required fields.</p>
+        </form>
+      </div>
+
+      <!-- CONTACT INFO -->
+      <div class="space-y-6">
+        
+        <!-- Email -->
+        <div class="bg-white shadow-lg rounded-xl p-6">
+          <div class="flex items-start gap-4">
+            <div class="text-3xl">📧</div>
+            <div>
+              <h4 class="text-xl font-bold mb-2">Email</h4>
+              <p class="text-gray-600">support@travelhub.com</p>
+              <p class="text-gray-600">info@travelhub.com</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phone -->
+        <div class="bg-white shadow-lg rounded-xl p-6">
+          <div class="flex items-start gap-4">
+            <div class="text-3xl">📞</div>
+            <div>
+              <h4 class="text-xl font-bold mb-2">Phone</h4>
+              <p class="text-gray-600">+1 (800) 123-4567</p>
+              <p class="text-gray-600">+1 (800) 987-6543</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Address -->
+        <div class="bg-white shadow-lg rounded-xl p-6">
+          <div class="flex items-start gap-4">
+            <div class="text-3xl">📍</div>
+            <div>
+              <h4 class="text-xl font-bold mb-2">Address</h4>
+              <p class="text-gray-600">123 Travel Street</p>
+              <p class="text-gray-600">New York, NY 10001</p>
+              <p class="text-gray-600">United States</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Business Hours -->
+        <div class="bg-white shadow-lg rounded-xl p-6">
+          <div class="flex items-start gap-4">
+            <div class="text-3xl">🕐</div>
+            <div>
+              <h4 class="text-xl font-bold mb-2">Business Hours</h4>
+              <p class="text-gray-600">Monday - Friday: 9:00 AM - 6:00 PM</p>
+              <p class="text-gray-600">Saturday: 10:00 AM - 4:00 PM</p>
+              <p class="text-gray-600">Sunday: Closed</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MAP & DIRECTIONS -->
+  <section class="bg-white py-10 mt-10">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 class="text-2xl font-bold mb-6">Visit Our Office</h3>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Embedded Map -->
+        <div>
+          <iframe
+            id="officeMap"
+            src="https://www.google.com/maps?q=123+Travel+Street+New+York+NY+10001&output=embed"
+            class="w-full h-96 rounded-xl border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <!-- Directions UI -->
+        <div class="flex flex-col justify-start">
+          <h4 class="text-lg font-semibold mb-2">Get Directions</h4>
+          <p class="text-gray-600 mb-4">Destination: <strong>123 Travel Street, New York, NY 10001</strong></p>
+
+          <label class="block text-sm font-medium mb-2">Your Starting Address</label>
+          <input id="dirOrigin" type="text" placeholder="Enter starting address (or leave blank)" class="w-full border border-gray-300 px-4 py-2 rounded focus:outline-none focus:ring-2 focus:ring-blue-600" />
+
+          <div class="flex gap-3 mt-4">
+            <button id="getDirections" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Open Directions</button>
+            <button id="useMyLocation" class="bg-gray-200 text-gray-800 px-4 py-2 rounded hover:bg-gray-300">Use my location</button>
+          </div>
+
+          <p id="dirError" class="text-red-600 mt-3 hidden"></p>
+
+          <p class="text-gray-500 text-sm mt-4">Tip: If you leave the starting address blank, click "Use my location" to use your device's GPS.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-center text-white py-5 mt-10">
+    <p>© 2025 TravelHub</p>
+  </footer>
+
+  <script type="module" src="js/contact.js"></script>
+</body>
+</html>

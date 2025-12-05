@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Booking | TravelHub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">✈️ TravelHub</h1>
+      <ul class="hidden md:flex gap-6 text-lg font-medium">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li class="text-blue-600 font-semibold">Booking</li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- CONTENT -->
+  <section class="max-w-4xl mx-auto px-4 mt-10">
+    <h2 class="text-4xl font-bold mb-6">Book Your Trip</h2>
+
+    <!-- PACKAGE SELECTION -->
+    <div id="packageSelection" class="bg-white shadow-lg p-6 rounded-xl mb-6">
+      <label class="block text-lg font-semibold mb-3">Select a Package</label>
+      <select id="packageSelect" class="w-full border border-gray-300 px-4 py-2 rounded focus:outline-none focus:ring-2 focus:ring-blue-600">
+        <option value="">-- Choose a package --</option>
+      </select>
+    </div>
+
+    <!-- PACKAGE INFO -->
+    <div id="packageInfo" class="bg-white shadow-lg p-6 rounded-xl mb-6">
+      <p class="text-center text-gray-500">Select a package above to get started</p>
+    </div>
+
+    <!-- FORM -->
+    <form id="bookingForm" class="bg-white shadow-lg p-6 rounded-xl space-y-4">
+
+      <input id="fullName" type="text" placeholder="Full Name"
+        class="w-full border px-4 py-2 rounded" />
+
+      <input id="phone" type="text" placeholder="Phone Number"
+        class="w-full border px-4 py-2 rounded" />
+
+      <input id="travelers" type="number" placeholder="Number of Travelers"
+        min="1"
+        class="w-full border px-4 py-2 rounded" />
+
+      <input id="date" type="date"
+        class="w-full border px-4 py-2 rounded" />
+
+      <textarea id="notes" placeholder="Additional requests..."
+        class="w-full border px-4 py-2 rounded h-28"></textarea>
+
+      <button type="submit"
+        class="bg-blue-600 text-white px-6 py-3 rounded text-lg hover:bg-blue-700 w-full">
+        Confirm Booking
+      </button>
+
+      <p id="errorMsg" class="text-red-500 text-center text-sm"></p>
+    </form>
+  </section>
+
+  <footer class="bg-gray-900 text-center text-white py-5 mt-10">
+    <p>© 2025 TravelHub</p>
+  </footer>
+
+  <script type="module" src="js/booking.js"></script>
+</body>
+</html>
